@@ -1,0 +1,17 @@
+{
+    // Format files on save
+    "editor.formatOnSave": true,
+    // Run ESLint fixes on save (requires ESLint extension)
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    },
+    // Make sure ESLint validates TypeScript/TSX files
+    "eslint.validate": [
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact"
+    ],
+    // Optional: show ESLint problems in the Problems panel
+    "eslint.alwaysShowStatus": true
+}
